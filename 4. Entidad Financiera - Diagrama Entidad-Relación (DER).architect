@@ -1,0 +1,822 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<architect-project version="1.0" appversion="1.0.9">
+ <project-name>Architect</project-name>
+ <print-settings numCopies="1" zoom="1.0" pageNumbersPrinted="true" orientation="1" paperWidth="612.0" paperHeight="792.0" leftBorder="50.0" rightBorder="50.0" topBorder="50.0" bottomBorder="50.0" />
+ <project-data-sources>
+  <data-source id="DS0">
+   <property key="Logical" value="PlayPen Database" />
+  </data-source>
+ </project-data-sources>
+ <source-databases>
+ </source-databases>
+ <target-database id="ppdb" dbcs-ref="DS0">
+  <table id="TAB1" populated="true" UUID="38aac0bf-f98b-4c48-90dd-59ffd9c35c82" name="Asociado" objectType="TABLE" physicalName="asociado" >
+   <remarks>Tabla que almacena los datos personales de los asociados.</remarks>
+   <folder id="FOLTAB11" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL2" populated="true" UUID="dda49144-d288-46cf-b950-f8fb2e4d9c76" autoIncrement="false" autoIncrementSequenceName="asociado_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL3" populated="true" UUID="b0c79333-8ee5-449c-a818-8e31390ed77b" autoIncrement="false" autoIncrementSequenceName="asociado_nombre_seq" defaultValue="" name="nombre" nullable="0" physicalName="nombre" precision="50" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Primer nombre del asociado.</remarks>
+    </column>
+    <column id="COL4" populated="true" UUID="89cbbf3f-aa49-4ac4-a4bd-0004d6f9b1c3" autoIncrement="false" autoIncrementSequenceName="asociado_apellido_seq" defaultValue="" name="apellido" nullable="0" physicalName="apellido" precision="50" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Apellido del asociado.</remarks>
+    </column>
+    <column id="COL5" populated="true" UUID="7e1b68d0-f3c5-49e9-a47f-6f5bdb0e4789" autoIncrement="false" autoIncrementSequenceName="asociado_cedula_seq" defaultValue="" name="cedula" nullable="0" physicalName="cedula" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Documento de identidad personal.</remarks>
+    </column>
+    <column id="COL6" populated="true" UUID="2ca17621-0e81-4991-b72f-d477778375cd" autoIncrement="false" autoIncrementSequenceName="asociado_ruc_seq" defaultValue="" name="ruc" nullable="1" physicalName="ruc" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Registro Único de Contribuyente.</remarks>
+    </column>
+    <column id="COL7" populated="true" UUID="265c8533-2968-40fa-a1f1-d0d36601f6ee" autoIncrement="false" autoIncrementSequenceName="asociado_fecha_nacimiento_seq" defaultValue="" name="fecha_nacimiento" nullable="0" physicalName="fecha_nacimiento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha de nacimiento.</remarks>
+    </column>
+    <column id="COL8" populated="true" UUID="4f977514-4b66-405a-9a00-c23b94bd2eba" autoIncrement="false" autoIncrementSequenceName="asociado_direccion_seq" defaultValue="" name="direccion" nullable="0" physicalName="direccion" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Domicilio o lugar de residencia.</remarks>
+    </column>
+    <column id="COL9" populated="true" UUID="25a8afc8-8ee7-4423-bf2e-d6fab2432cd6" autoIncrement="false" autoIncrementSequenceName="asociado_correo_seq" defaultValue="" name="correo" nullable="0" physicalName="correo" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Email del asociado.</remarks>
+    </column>
+    <column id="COL10" populated="true" UUID="2de80216-6130-47df-9877-7783422be572" autoIncrement="false" autoIncrementSequenceName="asociado_telefono_seq" defaultValue="" name="telefono" nullable="0" physicalName="telefono" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Teléfono de contacto.</remarks>
+    </column>
+    <column id="COL11" populated="true" UUID="5284ab71-1fb8-47e4-a61c-cbdd889fd8ef" autoIncrement="false" autoIncrementSequenceName="asociado_fecha_registro_seq" defaultValue="" name="fecha_registro" nullable="0" physicalName="fecha_registro" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha en que se registró el asociado.</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB13" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB12" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB14" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX12" populated="true" UUID="46c38a0a-86e7-4f72-a1bb-add845d1a8fc" clustered="false" name="PK_asociado" physicalName="pk_asociado" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC13" populated="true" UUID="d9ada603-3990-4d00-94f6-bec9b90e0cc8" ascendingOrDescending="UNSPECIFIED" column-ref="COL2" name="id_asociado" physicalName="id_asociado" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB14" populated="true" UUID="638b5288-a673-4841-b7ba-80796f3fd79f" name="Cuenta" objectType="TABLE" physicalName="cuenta" >
+   <remarks>Representa las cuentas bancarias asociadas a los asociados.</remarks>
+   <folder id="FOLTAB141" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL15" populated="true" UUID="708b8732-659a-482e-ab57-c3872a410c19" autoIncrement="true" autoIncrementSequenceName="cuenta_id_cuenta_seq" defaultValue="" name="id_cuenta" nullable="0" physicalName="id_cuenta" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único de la cuenta.</remarks>
+    </column>
+    <column id="COL16" populated="true" UUID="c3965c63-65f6-4938-9e43-806d7d8f801f" autoIncrement="false" autoIncrementSequenceName="cuenta_nro_cuenta_seq" defaultValue="" name="nro_cuenta" nullable="0" physicalName="nro_cuenta" precision="30" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Número único de cuenta (visible al socio).</remarks>
+    </column>
+    <column id="COL17" populated="true" UUID="b16365da-f550-4556-bc41-d3a77d398a71" autoIncrement="false" autoIncrementSequenceName="cuenta_tipo_cuenta_seq" defaultValue="" name="tipo_cuenta" nullable="0" physicalName="tipo_cuenta" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Tipo de cuenta: ahorro, corriente, etc.</remarks>
+    </column>
+    <column id="COL18" populated="true" UUID="159b5f28-9820-4ecd-bb8c-9629b4302d2c" autoIncrement="false" autoIncrementSequenceName="cuenta_saldo_seq" defaultValue="0.00" name="saldo" nullable="0" physicalName="saldo" precision="15" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Saldo actual de la cuenta.</remarks>
+    </column>
+    <column id="COL19" populated="true" UUID="ad22be33-85c9-4f56-971e-26bf2868920c" autoIncrement="false" autoIncrementSequenceName="cuenta_estado_seq" defaultValue="&apos;activa&apos;" name="estado" nullable="0" physicalName="estado" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Estado de la cuenta: activa, cerrada, etc.</remarks>
+    </column>
+    <column id="COL20" populated="true" UUID="8fe8cf88-d35c-4e3e-8094-e5926cb8bdb9" autoIncrement="false" autoIncrementSequenceName="cuenta_fecha_apertura_seq" defaultValue="" name="fecha_apertura" nullable="0" physicalName="fecha_apertura" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha en la que se creó la cuenta.</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB143" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB142" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB144" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX21" populated="true" UUID="47eb9dc6-2aea-4787-a119-282bf0536d72" clustered="false" name="pk_cuenta" physicalName="pk_cuenta" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC22" populated="true" UUID="c41e29f4-1eb4-435f-b752-fc67a50a954f" ascendingOrDescending="UNSPECIFIED" column-ref="COL15" name="id_cuenta" physicalName="id_cuenta" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB23" populated="true" UUID="eac60966-0782-4f96-99fb-36f82a9fe4eb" name="asociado_cuenta" objectType="TABLE" physicalName="asociado_cuenta" >
+   <remarks>Relaciona un asociado con una cuenta. Se utiliza para manejar cuentas conjuntas.</remarks>
+   <folder id="FOLTAB231" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL24" populated="true" UUID="00fb8156-b577-4aab-ba9b-8e5fa57aff8b" autoIncrement="false" autoIncrementSequenceName="asociado_cuenta_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL25" populated="true" UUID="1f55a342-5546-4b7c-81a1-e15a09b9038a" autoIncrement="false" autoIncrementSequenceName="asociado_cuenta_id_cuenta_seq" defaultValue="" name="id_cuenta" nullable="0" physicalName="id_cuenta" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único de la cuenta.</remarks>
+    </column>
+    <column id="COL26" populated="true" UUID="9ea87d20-471f-4221-b76e-1025e49315ea" autoIncrement="false" autoIncrementSequenceName="asociado_cuenta_tipo_titularidad_seq" defaultValue="" name="tipo_titularidad" nullable="0" physicalName="tipo_titularidad" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Ej: &quot;titular&quot;, &quot;cotitular&quot;, &quot;autorizado&quot;</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB233" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB232" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB234" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX27" populated="true" UUID="965e4994-9e71-4643-85f6-9fe1053fbb70" clustered="false" name="pk_asociado_cuenta" physicalName="pk_asociado_cuenta" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC28" populated="true" UUID="6528136a-0a4c-478b-b78a-bc8ba0f1b663" ascendingOrDescending="UNSPECIFIED" column-ref="COL24" name="id_asociado" physicalName="id_asociado" />
+     <index-column id="IDC29" populated="true" UUID="79617a6d-ba6d-4981-acc0-3798f591123c" ascendingOrDescending="UNSPECIFIED" column-ref="COL25" name="id_cuenta" physicalName="id_cuenta" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB30" populated="true" UUID="100a8259-621e-4aa8-94c7-51d875f54c50" name="institucion_externa" objectType="TABLE" physicalName="institucion_externa" >
+   <remarks>Representa instituciones externas como bancos, cooperativas u otras entidades financieras.</remarks>
+   <folder id="FOLTAB301" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL31" populated="true" UUID="c6475187-cad8-42ad-866a-3c7d32d8bccb" autoIncrement="false" autoIncrementSequenceName="institucion_externa_id_institucion_externa_seq" defaultValue="" name="id_institucion_externa" nullable="0" physicalName="id_institucion_externa" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL32" populated="true" UUID="7c007914-c37d-47f6-9be4-b518c02f523a" autoIncrement="false" autoIncrementSequenceName="institucion_externa_nombre_seq" defaultValue="" name="nombre" nullable="0" physicalName="nombre" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Nombre de la institución</remarks>
+    </column>
+    <column id="COL33" populated="true" UUID="50c0df5c-f245-4954-a777-aa393290dfa7" autoIncrement="false" autoIncrementSequenceName="institucion_externa_tipo_seq" defaultValue="" name="tipo" nullable="0" physicalName="tipo" precision="50" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Banco, Cooperativa, Empresa, etc.</remarks>
+    </column>
+    <column id="COL34" populated="true" UUID="e522ac97-cfb3-4cf1-a31b-e857cb1a0a98" autoIncrement="false" autoIncrementSequenceName="institucion_externa_ruc_seq" defaultValue="" name="ruc" nullable="0" physicalName="ruc" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Registro Único del Contribuyente.</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB303" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB302" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB304" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX35" populated="true" UUID="6a25f620-0c69-4a0d-8fa1-ef33c86a8755" clustered="false" name="pk_institucion_externa" physicalName="pk_institucion_externa" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC36" populated="true" UUID="77d7eba7-0672-47e9-84a6-ac081420629d" ascendingOrDescending="UNSPECIFIED" column-ref="COL31" name="id_institucion_externa" physicalName="id_institucion_externa" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB37" populated="true" UUID="f69155ae-63b5-4abe-b95d-d2c793d64e2d" name="transferencia" objectType="TABLE" physicalName="transferencia" >
+   <remarks>Representa una transferencia hecha desde una cuenta a una institución externa.</remarks>
+   <folder id="FOLTAB371" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL38" populated="true" UUID="7a6ff488-f23b-4801-8d43-47ca890bbf12" autoIncrement="true" autoIncrementSequenceName="transferencia_id_transferencia_seq" defaultValue="" name="id_transferencia" nullable="0" physicalName="id_transferencia" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL39" populated="true" UUID="56721199-5900-41d8-b4b8-cd1e981b22f8" autoIncrement="false" autoIncrementSequenceName="transferencia_id_cuenta_seq" defaultValue="" name="id_cuenta" nullable="0" physicalName="id_cuenta" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único de la cuenta.</remarks>
+    </column>
+    <column id="COL40" populated="true" UUID="5e095ce8-bbc4-4125-bf7e-79b0cca148dd" autoIncrement="false" autoIncrementSequenceName="transferencia_monto_seq" defaultValue="" name="monto" nullable="0" physicalName="monto" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto de la transferencia</remarks>
+    </column>
+    <column id="COL41" populated="true" UUID="99052636-2fb1-401c-964a-1af84ab5dcf5" autoIncrement="false" autoIncrementSequenceName="transferencia_fecha_seq" defaultValue="" name="fecha" nullable="0" physicalName="fecha" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha en la que se realizó la transferencia</remarks>
+    </column>
+    <column id="COL42" populated="true" UUID="8d8f9986-5ca9-4137-a28a-5bba87c2360d" autoIncrement="false" autoIncrementSequenceName="transferencia_tipo_seq" defaultValue="" name="tipo" nullable="0" physicalName="tipo" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Ej: &quot;saliente&quot;, &quot;entrante&quot;</remarks>
+    </column>
+    <column id="COL43" populated="true" UUID="dca1fcfc-9e4b-413a-94bc-39e2e8445f8d" autoIncrement="false" autoIncrementSequenceName="transferencia_motivo_seq" defaultValue="NULL" name="motivo" nullable="1" physicalName="motivo" precision="200" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Descripción o razón de la transferencia</remarks>
+    </column>
+    <column id="COL44" populated="true" UUID="c73343ea-dc47-4592-ab2c-63ea883db154" autoIncrement="false" autoIncrementSequenceName="transferencia_id_institucion_externa_seq" defaultValue="" name="id_institucion_externa" nullable="0" physicalName="id_institucion_externa" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB373" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB372" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB374" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX45" populated="true" UUID="39486b34-56c9-4c28-819a-e8b7363189e6" clustered="false" name="pk_transferencia" physicalName="pk_transferencia" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC46" populated="true" UUID="25fcce7a-5d3f-4791-a7c9-555c4201583b" ascendingOrDescending="UNSPECIFIED" column-ref="COL38" name="id_transferencia" physicalName="id_transferencia" />
+     <index-column id="IDC47" populated="true" UUID="a03a3bd7-971e-427f-971d-2be8042539da" ascendingOrDescending="UNSPECIFIED" column-ref="COL39" name="id_cuenta" physicalName="id_cuenta" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB48" populated="true" UUID="96768d88-585d-4593-b4a4-3bc6f2df8626" name="credito" objectType="TABLE" physicalName="credito" >
+   <remarks>Contiene información sobre los créditos solicitados o activos por parte de los asociados.</remarks>
+   <folder id="FOLTAB481" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL49" populated="true" UUID="5081c19a-343b-4813-a639-a303ac3cf44f" autoIncrement="true" autoIncrementSequenceName="credito_id_credito_seq" defaultValue="" name="id_credito" nullable="0" physicalName="id_credito" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL50" populated="true" UUID="15b01bcf-2f98-4ac0-b15d-3f7f64476862" autoIncrement="false" autoIncrementSequenceName="credito_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL51" populated="true" UUID="3b881d33-49f7-4958-864a-f892b71cf134" autoIncrement="false" autoIncrementSequenceName="credito_monto_seq" defaultValue="" name="monto" nullable="0" physicalName="monto" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto total del crédito</remarks>
+    </column>
+    <column id="COL52" populated="true" UUID="13d636b3-283d-4695-8491-14a8b1a55b44" autoIncrement="false" autoIncrementSequenceName="credito_estado_seq" defaultValue="&apos;activo&apos;" name="estado" nullable="0" physicalName="estado" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Estado: aprobado, activo, cancelado…</remarks>
+    </column>
+    <column id="COL53" populated="true" UUID="14f6f5da-6181-42aa-95ac-b69ce80ffc04" autoIncrement="false" autoIncrementSequenceName="credito_tipo_credito_seq" defaultValue="" name="tipo_credito" nullable="0" physicalName="tipo_credito" precision="30" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Común o tarjeta.</remarks>
+    </column>
+    <column id="COL54" populated="true" UUID="46d5c94d-8336-42a6-88f8-e0a958ba698a" autoIncrement="false" autoIncrementSequenceName="credito_tipo_interes_seq" defaultValue="" name="tipo_interes" nullable="0" physicalName="tipo_interes" precision="15" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Fijo o variable</remarks>
+    </column>
+    <column id="COL55" populated="true" UUID="34700790-faec-4018-ac2d-6e3c22d20bf0" autoIncrement="false" autoIncrementSequenceName="credito_interes_anual_seq" defaultValue="" name="interes_anual" nullable="0" physicalName="interes_anual" precision="5" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>% de interés anual</remarks>
+    </column>
+    <column id="COL56" populated="true" UUID="350f698b-8205-4dd3-add8-fbd414abefa0" autoIncrement="false" autoIncrementSequenceName="credito_plazo_meses_seq" defaultValue="" name="plazo_meses" nullable="0" physicalName="plazo_meses" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Plazo de pago</remarks>
+    </column>
+    <column id="COL57" populated="true" UUID="78d82bf3-ed2f-48c9-a444-5f7220119f61" autoIncrement="false" autoIncrementSequenceName="credito_garantia_seq" defaultValue="NULL" name="garantia" nullable="1" physicalName="garantia" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Garantía ofrecida, si aplica</remarks>
+    </column>
+    <column id="COL58" populated="true" UUID="789de601-fb12-4f10-ac57-0d0124643797" autoIncrement="false" autoIncrementSequenceName="credito_fecha_solicitud_seq" defaultValue="" name="fecha_solicitud" nullable="0" physicalName="fecha_solicitud" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha de solicitud del crédito</remarks>
+    </column>
+    <column id="COL59" populated="true" UUID="dfb987ee-bc04-4184-954d-8a77096183b1" autoIncrement="false" autoIncrementSequenceName="credito_fecha_aprobacion_seq" defaultValue="NULL" name="fecha_aprobacion" nullable="1" physicalName="fecha_aprobacion" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha en que se aprobó</remarks>
+    </column>
+    <column id="COL60" populated="true" UUID="2e5c66a8-8816-43d4-b359-20eb695476b4" autoIncrement="false" autoIncrementSequenceName="credito_fecha_emision_seq" defaultValue="NULL" name="fecha_emision" nullable="1" physicalName="fecha_emision" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha de emisión (inicio)</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB483" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB482" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB484" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX61" populated="true" UUID="fac439ed-0179-406f-bbc3-952c67d728ed" clustered="false" name="pk_credito" physicalName="pk_credito" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC62" populated="true" UUID="d1758be8-102d-45d3-b9bb-e0aed14ab51a" ascendingOrDescending="UNSPECIFIED" column-ref="COL49" name="id_credito" physicalName="id_credito" />
+     <index-column id="IDC63" populated="true" UUID="8c90ffc2-46be-4db6-bd00-133fc436ba0b" ascendingOrDescending="UNSPECIFIED" column-ref="COL50" name="id_asociado" physicalName="id_asociado" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB64" populated="true" UUID="8705e526-d41a-4c32-9baf-0c793bba4685" name="cuota" objectType="TABLE" physicalName="cuota" >
+   <remarks>Representa cada cuota correspondiente a un crédito.</remarks>
+   <folder id="FOLTAB641" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL65" populated="true" UUID="26d6df9d-352a-4712-9fec-2997823ea0c4" autoIncrement="true" autoIncrementSequenceName="cuota_id_cuota_seq" defaultValue="" name="id_cuota" nullable="0" physicalName="id_cuota" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL66" populated="true" UUID="d358c9ae-1d8b-4436-937b-361b96b881bd" autoIncrement="false" autoIncrementSequenceName="cuota_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL67" populated="true" UUID="390f9d79-9e28-4ce2-934b-b123cf8774ac" autoIncrement="false" autoIncrementSequenceName="cuota_id_credito_seq" defaultValue="" name="id_credito" nullable="0" physicalName="id_credito" precision="0" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL68" populated="true" UUID="7281c892-c1ea-4c75-9c65-f4a3de57666c" autoIncrement="false" autoIncrementSequenceName="cuota_nro_cuota_seq" defaultValue="" name="nro_cuota" nullable="0" physicalName="nro_cuota" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Número de la cuota</remarks>
+    </column>
+    <column id="COL69" populated="true" UUID="0f6a2260-3bfb-4eb0-a7b7-fa8e22e3dc46" autoIncrement="false" autoIncrementSequenceName="cuota_fecha_vencimiento_seq" defaultValue="" name="fecha_vencimiento" nullable="0" physicalName="fecha_vencimiento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Vencimiento de la cuota</remarks>
+    </column>
+    <column id="COL70" populated="true" UUID="48ae8804-aab8-4a27-9d84-c03bf51c9598" autoIncrement="false" autoIncrementSequenceName="cuota_monto_total_seq" defaultValue="" name="monto_total" nullable="0" physicalName="monto_total" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto total de esta cuota</remarks>
+    </column>
+    <column id="COL71" populated="true" UUID="e18cabc2-b781-42e0-a247-9256afc2eb51" autoIncrement="false" autoIncrementSequenceName="cuota_estado_seq" defaultValue="&apos;pendiente&apos;" name="estado" nullable="0" physicalName="estado" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Pagado, pendiente, atrasado…</remarks>
+    </column>
+    <column id="COL72" populated="true" UUID="b8ea064f-7536-4ccc-a4b8-f71663f91212" autoIncrement="false" autoIncrementSequenceName="cuota_multa_seq" defaultValue="0.00" name="multa" nullable="1" physicalName="multa" precision="10" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Multa si existe retraso</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB643" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB642" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB644" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX73" populated="true" UUID="e440f688-52db-4691-ae92-da343522f5f2" clustered="false" name="pk_cuota" physicalName="pk_cuota" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC74" populated="true" UUID="0700e682-0278-4433-a73f-b4a6640f135b" ascendingOrDescending="UNSPECIFIED" column-ref="COL65" name="id_cuota" physicalName="id_cuota" />
+     <index-column id="IDC75" populated="true" UUID="86f2ac5f-d481-44e2-ada6-d391d47ac286" ascendingOrDescending="UNSPECIFIED" column-ref="COL66" name="id_asociado" physicalName="id_asociado" />
+     <index-column id="IDC76" populated="true" UUID="1c36e6b7-1f37-4d66-95ae-fa883bcdfd7c" ascendingOrDescending="UNSPECIFIED" column-ref="COL67" name="id_credito" physicalName="id_credito" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB77" populated="true" UUID="24568986-b495-472b-9be9-7985b16fc927" name="pago_cuota_credito" objectType="TABLE" physicalName="pago_cuota_credito" >
+   <remarks>Registra los pagos realizados para cuotas de créditos.</remarks>
+   <folder id="FOLTAB771" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL78" populated="true" UUID="f0e8ef1c-f0d9-4c4e-ba47-00498fca51e8" autoIncrement="true" autoIncrementSequenceName="pago_cuota_credito_id_pago_cuota_credito_seq" defaultValue="" name="id_pago_cuota_credito" nullable="0" physicalName="id_pago_cuota_credito" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL79" populated="true" UUID="9f2b4c94-fd17-4726-a8fa-a7f2e068f821" autoIncrement="false" autoIncrementSequenceName="pago_cuota_credito_id_cuota_seq" defaultValue="" name="id_cuota" nullable="0" physicalName="id_cuota" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL80" populated="true" UUID="ef825cbe-fced-4b0f-97db-149168370a52" autoIncrement="false" autoIncrementSequenceName="pago_cuota_credito_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL81" populated="true" UUID="d485713b-32ae-49be-b08b-d37b45b64d4f" autoIncrement="false" autoIncrementSequenceName="pago_cuota_credito_id_credito_seq" defaultValue="" name="id_credito" nullable="0" physicalName="id_credito" precision="0" primaryKeySeq="3" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL82" populated="true" UUID="78b4ca54-b035-4d40-95b6-4c046b00a917" autoIncrement="false" autoIncrementSequenceName="pago_cuota_credito_fecha_emision_seq" defaultValue="" name="fecha_emision" nullable="0" physicalName="fecha_emision" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha en que se realizó el pago</remarks>
+    </column>
+    <column id="COL83" populated="true" UUID="56afb8af-62e7-4f3e-afa0-b620cf0da042" autoIncrement="false" autoIncrementSequenceName="pago_cuota_credito_medio_de_pago_seq" defaultValue="" name="medio_de_pago" nullable="0" physicalName="medio_de_pago" precision="30" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Efectivo, transferencia, tarjeta, etc.</remarks>
+    </column>
+    <column id="COL84" populated="true" UUID="eb540f36-58bc-4f30-a565-2fad7a26a067" autoIncrement="false" autoIncrementSequenceName="pago_cuota_credito_monto_seq" defaultValue="" name="monto" nullable="0" physicalName="monto" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto abonado</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB773" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB772" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB774" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX85" populated="true" UUID="f7a245f3-42a2-4440-bfd4-f3a3feb568ba" clustered="false" name="pk_pago_cuota_credito" physicalName="pk_pago_cuota_credito" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC86" populated="true" UUID="e76ef75a-f0a6-4508-9719-7a6b719825b3" ascendingOrDescending="UNSPECIFIED" column-ref="COL78" name="id_pago_cuota_credito" physicalName="id_pago_cuota_credito" />
+     <index-column id="IDC87" populated="true" UUID="d7151b3f-e500-47fa-b3b1-7b1db21389e9" ascendingOrDescending="UNSPECIFIED" column-ref="COL79" name="id_cuota" physicalName="id_cuota" />
+     <index-column id="IDC88" populated="true" UUID="21b02aa7-4cf9-433e-9a03-8eec48bedd59" ascendingOrDescending="UNSPECIFIED" column-ref="COL80" name="id_asociado" physicalName="id_asociado" />
+     <index-column id="IDC89" populated="true" UUID="086f3062-9f90-4cfd-876d-ced038cf91dc" ascendingOrDescending="UNSPECIFIED" column-ref="COL81" name="id_credito" physicalName="id_credito" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB90" populated="true" UUID="0be9199d-48c6-413a-973d-7726e61a57bf" name="tarjeta" objectType="TABLE" physicalName="tarjeta" >
+   <remarks>Tabla base de todas las tarjetas. Es superclase para tarjetas de débito y crédito.</remarks>
+   <folder id="FOLTAB901" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL91" populated="true" UUID="5a40935f-293c-4d15-999c-08781cac9cc6" autoIncrement="true" autoIncrementSequenceName="tarjeta_id_tarjeta_seq" defaultValue="" name="id_tarjeta" nullable="0" physicalName="id_tarjeta" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL92" populated="true" UUID="a5ccb49f-66a6-4b7e-99df-4b385b272e9e" autoIncrement="false" autoIncrementSequenceName="tarjeta_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL93" populated="true" UUID="9bdedc84-7436-4a2a-8f74-7400c314e9ec" autoIncrement="false" autoIncrementSequenceName="tarjeta_nro_tarjeta_seq" defaultValue="" name="nro_tarjeta" nullable="0" physicalName="nro_tarjeta" precision="16" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="1" userDefinedTypeUUID="67ddc63f-5541-4dd1-9236-632d9d155e80" >
+     <remarks>Número único de tarjeta</remarks>
+    </column>
+    <column id="COL94" populated="true" UUID="fa9a1dc8-6d62-428d-8563-881eb4b3c2e4" autoIncrement="false" autoIncrementSequenceName="tarjeta_fecha_emision_seq" defaultValue="" name="fecha_emision" nullable="0" physicalName="fecha_emision" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha en que se generó la tarjeta</remarks>
+    </column>
+    <column id="COL95" populated="true" UUID="6ec643c0-d8f8-4f24-bbdc-d59d592ee530" autoIncrement="false" autoIncrementSequenceName="tarjeta_fecha_vencimiento_seq" defaultValue="" name="fecha_vencimiento" nullable="0" physicalName="fecha_vencimiento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha de vencimiento de la tarjeta</remarks>
+    </column>
+    <column id="COL96" populated="true" UUID="59a0655f-a805-40d3-a7db-45511c768f43" autoIncrement="false" autoIncrementSequenceName="tarjeta_estado_seq" defaultValue="&apos;activa&apos;" name="estado" nullable="0" physicalName="estado" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>activa, bloqueada, vencida, etc.</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB903" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB902" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB904" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX97" populated="true" UUID="e408a3c6-ec6c-4f8d-bcbe-648ec05a138d" clustered="false" name="pk_tarjeta" physicalName="pk_tarjeta" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC98" populated="true" UUID="91e14a79-db07-4375-b3db-439e31ebbc99" ascendingOrDescending="UNSPECIFIED" column-ref="COL91" name="id_tarjeta" physicalName="id_tarjeta" />
+     <index-column id="IDC99" populated="true" UUID="21219bae-25e6-4b6b-bf21-228cf6b6b6d5" ascendingOrDescending="UNSPECIFIED" column-ref="COL92" name="id_asociado" physicalName="id_asociado" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB100" populated="true" UUID="b75c6f06-2340-4285-901f-19a9e926f3cb" name="tarjeta_debito" objectType="TABLE" physicalName="tarjeta_debito" >
+   <remarks>Subclase de tarjeta que permite operar con cuenta asociada. Disjoint con tarjeta de crédito.</remarks>
+   <folder id="FOLTAB1001" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL101" populated="true" UUID="0837640e-d5eb-4966-8d7a-e4c857d70d7b" autoIncrement="false" autoIncrementSequenceName="tarjeta_debito_id_tarjeta_seq" defaultValue="" name="id_tarjeta" nullable="0" physicalName="id_tarjeta" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL102" populated="true" UUID="38cc4678-76a3-42e8-8356-8b4fa90c6158" autoIncrement="false" autoIncrementSequenceName="tarjeta_debito_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL103" populated="true" UUID="8153407e-1d8b-443c-8d07-4bf9f8e05da6" autoIncrement="false" autoIncrementSequenceName="tarjeta_debito_pin_seq" defaultValue="" name="pin" nullable="0" physicalName="pin" precision="4" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="1" userDefinedTypeUUID="67ddc63f-5541-4dd1-9236-632d9d155e80" >
+     <remarks>Clave de seguridad</remarks>
+    </column>
+    <column id="COL104" populated="true" UUID="a7299676-b87f-4df4-8af4-02049a223715" autoIncrement="false" autoIncrementSequenceName="tarjeta_debito_id_cuenta_seq" defaultValue="" name="id_cuenta" nullable="0" physicalName="id_cuenta" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único de la cuenta.</remarks>
+    </column>
+    <column id="COL105" populated="true" UUID="6374034f-04e7-4fa9-b8e3-5908c0497e8e" autoIncrement="false" autoIncrementSequenceName="tarjeta_debito_limite_extraccion_diario_seq" defaultValue="" name="limite_extraccion_diario" nullable="0" physicalName="limite_extraccion_diario" precision="10" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto máximo que puede extraerse al día.</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1003" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1002" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1004" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX106" populated="true" UUID="9d8c6fac-35f1-4982-9c19-eff06a93b502" clustered="false" name="pk_tarjeta_debito" physicalName="pk_tarjeta_debito" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC107" populated="true" UUID="60cc6f03-5fd9-4e6e-a879-3f7fbed8aba1" ascendingOrDescending="UNSPECIFIED" column-ref="COL101" name="id_tarjeta" physicalName="id_tarjeta" />
+     <index-column id="IDC108" populated="true" UUID="3c3f8e71-e7a7-4ad5-ab6d-e2271ce0c016" ascendingOrDescending="UNSPECIFIED" column-ref="COL102" name="id_asociado" physicalName="id_asociado" />
+     <index-column id="IDC109" populated="true" UUID="17b829b0-98bd-44ab-bbff-7495945bf990" ascendingOrDescending="UNSPECIFIED" column-ref="COL103" name="pin" physicalName="pin" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB110" populated="true" UUID="844cf5b3-81ba-4e1a-87d9-4a97da5a19f4" name="tarjeta_credito" objectType="TABLE" physicalName="tarjeta_credito" >
+   <remarks>Subclase de tarjeta que está asociada a un crédito. Disjoint con tarjeta de débito.</remarks>
+   <folder id="FOLTAB1101" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL111" populated="true" UUID="0c767b48-e008-4805-b4d0-0e083244ce16" autoIncrement="false" autoIncrementSequenceName="tarjeta_credito_id_tarjeta_seq" defaultValue="" name="id_tarjeta" nullable="0" physicalName="id_tarjeta" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL112" populated="true" UUID="e1fcf030-bb2a-4def-a2e7-57f595b3c0cf" autoIncrement="false" autoIncrementSequenceName="tarjeta_credito_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="1" referenceCount="2" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL113" populated="true" UUID="1e664847-eddd-4030-8319-876eeb5c99e7" autoIncrement="false" autoIncrementSequenceName="tarjeta_credito_id_credito_seq" defaultValue="" name="id_credito" nullable="0" physicalName="id_credito" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Clave primaria</remarks>
+    </column>
+    <column id="COL114" populated="true" UUID="acce3807-da22-43a1-b294-78c5f8b1c234" autoIncrement="false" autoIncrementSequenceName="tarjeta_credito_limite_credito_seq" defaultValue="" name="limite_credito" nullable="0" physicalName="limite_credito" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto máximo disponible</remarks>
+    </column>
+    <column id="COL115" populated="true" UUID="1dd1b78c-4b14-44fd-8796-0ff8cf7e7657" autoIncrement="false" autoIncrementSequenceName="tarjeta_credito_saldo_seq" defaultValue="0.00" name="saldo" nullable="0" physicalName="saldo" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Saldo disponible.</remarks>
+    </column>
+    <column id="COL116" populated="true" UUID="a80aa4f1-9be2-46ed-8008-92f90d19daf2" autoIncrement="false" autoIncrementSequenceName="tarjeta_credito_fecha_cierre_seq" defaultValue="" name="fecha_cierre" nullable="0" physicalName="fecha_cierre" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha en que se cierra el resumen mensual</remarks>
+    </column>
+    <column id="COL117" populated="true" UUID="42fc25d2-1b4c-4bd8-89c4-7192cb65f15f" autoIncrement="false" autoIncrementSequenceName="tarjeta_credito_fecha_vencimiento_pago_seq" defaultValue="" name="fecha_vencimiento_pago" nullable="0" physicalName="fecha_vencimiento_pago" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha límite para abonar el resumen</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1103" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1102" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1104" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX118" populated="true" UUID="fd94faef-d50a-4348-9d92-f31ae4dc6d58" clustered="false" name="pk_tarjeta_credito" physicalName="pk_tarjeta_credito" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC119" populated="true" UUID="70944409-16d6-42c7-8028-62f0c97126b9" ascendingOrDescending="UNSPECIFIED" column-ref="COL111" name="id_tarjeta" physicalName="id_tarjeta" />
+     <index-column id="IDC120" populated="true" UUID="396a43b6-5d72-49a6-b328-fcf4c2abb2ef" ascendingOrDescending="UNSPECIFIED" column-ref="COL112" name="id_asociado" physicalName="id_asociado" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB121" populated="true" UUID="b36f9a42-b5c0-4315-a90f-784658e951ed" name="tipo_servicio" objectType="TABLE" physicalName="tipo_servicio" >
+   <remarks>Tabla que clasifica los tipos de servicios disponibles (ej: cuota social, aporte, etc.).</remarks>
+   <folder id="FOLTAB1211" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL122" populated="true" UUID="ea6d95c3-3725-4fe7-b0a0-c07a69326c25" autoIncrement="true" autoIncrementSequenceName="tipo_servicio_id_tipo_servicio_seq" defaultValue="" name="id_tipo_servicio" nullable="0" physicalName="id_tipo_servicio" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del tipo</remarks>
+    </column>
+    <column id="COL123" populated="true" UUID="bd3167ef-0246-4c6b-a8fc-c31abcd461a4" autoIncrement="false" autoIncrementSequenceName="tipo_servicio_tipo_seq" defaultValue="" name="tipo" nullable="0" physicalName="tipo" precision="50" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Nombre del tipo de servicio</remarks>
+    </column>
+    <column id="COL124" populated="true" UUID="1568c76e-c182-4139-a7dd-273d0ee68fd9" autoIncrement="false" autoIncrementSequenceName="tipo_servicio_descripcion_seq" defaultValue="" name="descripcion" nullable="1" physicalName="descripcion" precision="150" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Descripción opcional del tipo.</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1213" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1212" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1214" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX125" populated="true" UUID="8fdc98f0-6e68-456b-b4e8-c8ec377fdaec" clustered="false" name="pk_tipo_servicio" physicalName="pk_tipo_servicio" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC126" populated="true" UUID="0232da29-aa4a-4b79-adaf-7e2ec866928d" ascendingOrDescending="UNSPECIFIED" column-ref="COL122" name="id_tipo_servicio" physicalName="id_tipo_servicio" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB127" populated="true" UUID="67d94228-eed2-40bc-a607-1837ad9329db" name="servicio" objectType="TABLE" physicalName="servicio" >
+   <remarks>Define los servicios disponibles, como la cuota social, y sus características.</remarks>
+   <folder id="FOLTAB1271" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL128" populated="true" UUID="0c141540-f0b8-4e67-ac6b-1429bdb131d0" autoIncrement="true" autoIncrementSequenceName="servicio_id_servicio_seq" defaultValue="" name="id_servicio" nullable="0" physicalName="id_servicio" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador del servicio</remarks>
+    </column>
+    <column id="COL129" populated="true" UUID="bda81feb-e1b5-48b3-813e-a649fb462475" autoIncrement="false" autoIncrementSequenceName="servicio_nombre_seq" defaultValue="" name="nombre" nullable="0" physicalName="nombre" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Nombre del servicio</remarks>
+    </column>
+    <column id="COL130" populated="true" UUID="93e30a39-8607-4ce2-8b5d-d226d8bbf096" autoIncrement="false" autoIncrementSequenceName="servicio_costo_seq" defaultValue="" name="costo" nullable="0" physicalName="costo" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto base del servicio</remarks>
+    </column>
+    <column id="COL131" populated="true" UUID="06776c69-082a-407b-84fd-7999cb6ce174" autoIncrement="false" autoIncrementSequenceName="servicio_frecuencia_seq" defaultValue="" name="frecuencia" nullable="0" physicalName="frecuencia" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>mensual, anual, etc.</remarks>
+    </column>
+    <column id="COL132" populated="true" UUID="7f738344-1004-42db-ba44-5389585c1471" autoIncrement="false" autoIncrementSequenceName="servicio_vencimiento_dia_seq" defaultValue="" name="vencimiento_dia" nullable="0" physicalName="vencimiento_dia" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Día del mes en que vence.</remarks>
+    </column>
+    <column id="COL133" populated="true" UUID="1433c806-d338-45af-8546-fef617b64131" autoIncrement="false" autoIncrementSequenceName="servicio_multa_base_seq" defaultValue="0.00" name="multa_base" nullable="1" physicalName="multa_base" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Multa en caso de retraso</remarks>
+    </column>
+    <column id="COL134" populated="true" UUID="a25d7185-2e75-41e1-b3c8-ccbab7a947d1" autoIncrement="false" autoIncrementSequenceName="servicio_id_tipo_servicio_seq" defaultValue="" name="id_tipo_servicio" nullable="0" physicalName="id_tipo_servicio" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del tipo</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1273" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1272" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1274" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX135" populated="true" UUID="257b3455-d8ac-46a4-96f3-4e36a807d023" clustered="false" name="pk_servicio" physicalName="pk_servicio" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC136" populated="true" UUID="35a4f681-6ed3-4843-a9f9-dafcb2157f81" ascendingOrDescending="UNSPECIFIED" column-ref="COL128" name="id_servicio" physicalName="id_servicio" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB137" populated="true" UUID="ae6ce4a3-7b9d-4d75-a794-193e44e15dbc" name="asociado_servicio" objectType="TABLE" physicalName="asociado_servicio" >
+   <remarks>Relación que asocia a cada socio con los servicios que tiene activos o pasados.</remarks>
+   <folder id="FOLTAB1371" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL138" populated="true" UUID="92a4e9a6-76e6-4c8b-a5ea-d62e76fb31d0" autoIncrement="false" autoIncrementSequenceName="asociado_servicio_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL139" populated="true" UUID="3223a314-0855-4c38-bbd9-1b82b5fd347e" autoIncrement="false" autoIncrementSequenceName="asociado_servicio_id_servicio_seq" defaultValue="" name="id_servicio" nullable="0" physicalName="id_servicio" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador del servicio</remarks>
+    </column>
+    <column id="COL140" populated="true" UUID="c1700782-e0e0-4e62-9b59-80b48aa07d3f" autoIncrement="false" autoIncrementSequenceName="asociado_servicio_estado_seq" defaultValue="&apos;activo&apos;" name="estado" nullable="0" physicalName="estado" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Estado actual del servicio</remarks>
+    </column>
+    <column id="COL141" populated="true" UUID="02852ac6-0101-4512-befb-8f973111a650" autoIncrement="false" autoIncrementSequenceName="asociado_servicio_fecha_inicio_seq" defaultValue="" name="fecha_inicio" nullable="0" physicalName="fecha_inicio" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha en que comenzó el servicio</remarks>
+    </column>
+    <column id="COL142" populated="true" UUID="e19124f7-0a8a-4b8f-ae89-ed507ceaabbb" autoIncrement="false" autoIncrementSequenceName="asociado_servicio_fecha_fin_seq" defaultValue="" name="fecha_fin" nullable="1" physicalName="fecha_fin" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha de finalización opcional</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1373" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1372" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1374" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX143" populated="true" UUID="72b8710d-df3b-4c4f-96bb-26d4900e92ba" clustered="false" name="pk_asociado_servicio" physicalName="pk_asociado_servicio" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC144" populated="true" UUID="1d1c91bf-4f6c-47b5-9c5c-84fc95107259" ascendingOrDescending="UNSPECIFIED" column-ref="COL138" name="id_asociado" physicalName="id_asociado" />
+     <index-column id="IDC145" populated="true" UUID="e14c72e1-d11f-4b83-9872-9f086729969f" ascendingOrDescending="UNSPECIFIED" column-ref="COL139" name="id_servicio" physicalName="id_servicio" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB146" populated="true" UUID="c35df4e7-4002-4348-b0a9-50713fecf29d" name="cuota_servicio" objectType="TABLE" physicalName="cuota_servicio" >
+   <remarks>Cuotas que deben pagarse por cada servicio asociado.</remarks>
+   <folder id="FOLTAB1461" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL147" populated="true" UUID="2f82b9b8-97f1-4ce2-b071-2539a854fd10" autoIncrement="true" autoIncrementSequenceName="cuota_servicio_id_cuota_servicio_seq" defaultValue="" name="id_cuota_servicio" nullable="0" physicalName="id_cuota_servicio" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único de la cuota</remarks>
+    </column>
+    <column id="COL148" populated="true" UUID="810db482-b981-4e75-a8ee-a15f186ed151" autoIncrement="false" autoIncrementSequenceName="cuota_servicio_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL149" populated="true" UUID="c83d2062-b7c1-4cd0-afbc-66e66e8db8e9" autoIncrement="false" autoIncrementSequenceName="cuota_servicio_id_servicio_seq" defaultValue="" name="id_servicio" nullable="0" physicalName="id_servicio" precision="0" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador del servicio</remarks>
+    </column>
+    <column id="COL150" populated="true" UUID="93d88f40-e746-4507-bb90-cb5a128cfe21" autoIncrement="false" autoIncrementSequenceName="cuota_servicio_nro_cuota_seq" defaultValue="" name="nro_cuota" nullable="0" physicalName="nro_cuota" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Número de la cuota</remarks>
+    </column>
+    <column id="COL151" populated="true" UUID="3631272d-269a-4552-8848-409d824263da" autoIncrement="false" autoIncrementSequenceName="cuota_servicio_fecha_vencimiento_seq" defaultValue="" name="fecha_vencimiento" nullable="0" physicalName="fecha_vencimiento" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha límite de pago</remarks>
+    </column>
+    <column id="COL152" populated="true" UUID="a5ae990a-8878-497a-b02d-2f63221d3da2" autoIncrement="false" autoIncrementSequenceName="cuota_servicio_monto_total_seq" defaultValue="" name="monto_total" nullable="0" physicalName="monto_total" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto total a pagar</remarks>
+    </column>
+    <column id="COL153" populated="true" UUID="dc6c1c43-88b3-4753-a061-a2630ca8ba2a" autoIncrement="false" autoIncrementSequenceName="cuota_servicio_estado_seq" defaultValue="" name="estado" nullable="0" physicalName="estado" precision="20" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Estado de la cuota</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1463" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1462" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1464" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX154" populated="true" UUID="fff09473-5b0a-4eaa-a761-cd44f2265e0f" clustered="false" name="pk_cuota_servicio" physicalName="pk_cuota_servicio" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC155" populated="true" UUID="c19dbd20-1eb4-4ad6-9cac-9adb44ca1fc1" ascendingOrDescending="UNSPECIFIED" column-ref="COL147" name="id_cuota_servicio" physicalName="id_cuota_servicio" />
+     <index-column id="IDC156" populated="true" UUID="ec84f67e-effe-4fdb-9197-38d01e75c20a" ascendingOrDescending="UNSPECIFIED" column-ref="COL148" name="id_asociado" physicalName="id_asociado" />
+     <index-column id="IDC157" populated="true" UUID="09e5731a-1f73-4eae-92f9-24a416636678" ascendingOrDescending="UNSPECIFIED" column-ref="COL149" name="id_servicio" physicalName="id_servicio" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB158" populated="true" UUID="a0075723-29bd-4c65-8e6c-b24300c90fe2" name="pago_servicio" objectType="TABLE" physicalName="pago_servicio" >
+   <remarks>Pagos realizados por el asociado para un servicio.</remarks>
+   <folder id="FOLTAB1581" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL159" populated="true" UUID="ea64cbd0-6ec4-4640-a751-0c208fe88b2d" autoIncrement="true" autoIncrementSequenceName="pago_servicio_id_pago_servicio_seq" defaultValue="" name="id_pago_servicio" nullable="0" physicalName="id_pago_servicio" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del pago</remarks>
+    </column>
+    <column id="COL160" populated="true" UUID="e6e48fd2-db4c-4868-bcf3-797a56969a78" autoIncrement="false" autoIncrementSequenceName="pago_servicio_id_servicio_seq" defaultValue="" name="id_servicio" nullable="0" physicalName="id_servicio" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador del servicio</remarks>
+    </column>
+    <column id="COL161" populated="true" UUID="676cc91e-8478-4429-8641-21c5f7c663cd" autoIncrement="false" autoIncrementSequenceName="pago_servicio_id_cuota_servicio_seq" defaultValue="" name="id_cuota_servicio" nullable="0" physicalName="id_cuota_servicio" precision="0" primaryKeySeq="2" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único de la cuota</remarks>
+    </column>
+    <column id="COL162" populated="true" UUID="65140126-fe7d-4897-8596-5f4b38cadad4" autoIncrement="false" autoIncrementSequenceName="pago_servicio_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="3" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL163" populated="true" UUID="dca7133c-bb2a-41d3-be94-b6a13410110b" autoIncrement="false" autoIncrementSequenceName="pago_servicio_fecha_emision_seq" defaultValue="" name="fecha_emision" nullable="0" physicalName="fecha_emision" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha de emisión del pago</remarks>
+    </column>
+    <column id="COL164" populated="true" UUID="4ded19f0-abd6-4186-bc46-cb8bfc6013f7" autoIncrement="false" autoIncrementSequenceName="pago_servicio_medio_de_pago_seq" defaultValue="" name="medio_de_pago" nullable="0" physicalName="medio_de_pago" precision="30" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Efectivo, transferencia, etc</remarks>
+    </column>
+    <column id="COL165" populated="true" UUID="f7eb2048-7476-4a56-90ae-bc1a7c084bdb" autoIncrement="false" autoIncrementSequenceName="pago_servicio_monto_seq" defaultValue="" name="monto" nullable="0" physicalName="monto" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto pagado</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1583" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1582" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1584" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX166" populated="true" UUID="8d4ae6f3-e077-4e6c-ba15-b6c52c68edcd" clustered="false" name="pk_pago_servicio" physicalName="pk_pago_servicio" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC167" populated="true" UUID="96080c0d-48ef-4202-b0e4-926f57558c8c" ascendingOrDescending="UNSPECIFIED" column-ref="COL159" name="id_pago_servicio" physicalName="id_pago_servicio" />
+     <index-column id="IDC168" populated="true" UUID="07b38326-1f01-494f-96df-aa53de7451fa" ascendingOrDescending="UNSPECIFIED" column-ref="COL160" name="id_servicio" physicalName="id_servicio" />
+     <index-column id="IDC169" populated="true" UUID="2af53485-6b9c-464c-8459-7a06471d59a9" ascendingOrDescending="UNSPECIFIED" column-ref="COL161" name="id_cuota_servicio" physicalName="id_cuota_servicio" />
+     <index-column id="IDC170" populated="true" UUID="4808629d-8f36-4fd3-837e-4a181a8197d2" ascendingOrDescending="UNSPECIFIED" column-ref="COL162" name="id_asociado" physicalName="id_asociado" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB171" populated="true" UUID="68cd89f5-e83c-4bd3-a646-8e6de39deb17" name="servicio_tercero" objectType="TABLE" physicalName="servicio_tercero" >
+   <remarks>Servicio de tercero.</remarks>
+   <folder id="FOLTAB1711" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL172" populated="true" UUID="f0a5283d-4935-44c7-9c51-1ca7750390ed" autoIncrement="true" autoIncrementSequenceName="servicio_tercero_id_servicio_tercero_seq" defaultValue="" name="id_servicio_tercero" nullable="0" physicalName="id_servicio_tercero" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único</remarks>
+    </column>
+    <column id="COL173" populated="true" UUID="048320d0-5b1a-471e-a662-b7fd375a50e6" autoIncrement="false" autoIncrementSequenceName="servicio_tercero_nombre_seq" defaultValue="" name="nombre" nullable="0" physicalName="nombre" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Nombre del servicio</remarks>
+    </column>
+    <column id="COL174" populated="true" UUID="45207d2f-eee1-4937-9ee5-654cfb5499d0" autoIncrement="false" autoIncrementSequenceName="servicio_tercero_descripcion_seq" defaultValue="" name="descripcion" nullable="1" physicalName="descripcion" precision="150" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Descripción detallada</remarks>
+    </column>
+    <column id="COL175" populated="true" UUID="19b89334-7c01-49cf-87d4-1d933a621b64" autoIncrement="false" autoIncrementSequenceName="servicio_tercero_proveedor_seq" defaultValue="" name="proveedor" nullable="0" physicalName="proveedor" precision="100" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Nombre del proveedor</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1713" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1712" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1714" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX176" populated="true" UUID="96fed4b8-ee1b-4e56-99ba-149f26992a06" clustered="false" name="pk_servicio_tercero" physicalName="pk_servicio_tercero" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC177" populated="true" UUID="6ea65397-bb4f-457c-9dbb-5999427604c0" ascendingOrDescending="UNSPECIFIED" column-ref="COL172" name="id_servicio_tercero" physicalName="id_servicio_tercero" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB178" populated="true" UUID="8ece2627-d797-45f8-8649-e9163c430626" name="pago_servicio_tercero" objectType="TABLE" physicalName="pago_servicio_tercero" >
+   <remarks>Registra el pago que realiza un asociado a un servicio de terceros.</remarks>
+   <folder id="FOLTAB1781" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL179" populated="true" UUID="af9b6c97-b4f7-4a5c-8b68-5a346045d2a2" autoIncrement="false" autoIncrementSequenceName="asociado_id_asociado_seq" defaultValue="" name="id_asociado" nullable="0" physicalName="id_asociado" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del asociado.</remarks>
+    </column>
+    <column id="COL180" populated="true" UUID="304c64a6-24a6-44ca-8e83-30f3ca3e31c9" autoIncrement="false" autoIncrementSequenceName="servicio_tercero_id_servicio_tercero_seq" defaultValue="" name="id_servicio_tercero" nullable="0" physicalName="id_servicio_tercero" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único</remarks>
+    </column>
+    <column id="COL181" populated="true" UUID="fcab5e91-8cce-44a3-b192-959b28a40ac0" autoIncrement="false" autoIncrementSequenceName="pago_servicio_tercero_fecha_pago_seq" defaultValue="" name="fecha_pago" nullable="0" physicalName="fecha_pago" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha del pago</remarks>
+    </column>
+    <column id="COL182" populated="true" UUID="27fe1aaa-be28-48ab-9388-add347a6e407" autoIncrement="false" autoIncrementSequenceName="pago_servicio_tercero_medio_de_pago_seq" defaultValue="" name="medio_de_pago" nullable="0" physicalName="medio_de_pago" precision="50" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Tipo: efectivo, tarjeta, etc.</remarks>
+    </column>
+    <column id="COL183" populated="true" UUID="f30025a4-bdca-4e4f-9b46-3a25573c9ed8" autoIncrement="false" autoIncrementSequenceName="pago_servicio_tercero_monto_seq" defaultValue="" name="monto" nullable="0" physicalName="monto" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto pagado.</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1783" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1782" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1784" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX184" populated="true" UUID="9bba2cde-825a-4a8a-9c25-6dc31b787e64" clustered="false" name="pk_pago_servicio_tercero" physicalName="pk_pago_servicio_tercero" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC185" populated="true" UUID="b3538ba9-39ea-4bc3-9c50-a4a418289c33" ascendingOrDescending="UNSPECIFIED" column-ref="COL179" name="id_asociado" physicalName="id_asociado" />
+     <index-column id="IDC186" populated="true" UUID="21f39706-06ad-436f-9243-fd8e11220526" ascendingOrDescending="UNSPECIFIED" column-ref="COL180" name="id_servicio_tercero" physicalName="id_servicio_tercero" />
+    </index>
+   </folder>
+  </table>
+  <table id="TAB187" populated="true" UUID="6adcdbf8-4da0-4879-8aa5-7772bb8523bd" name="ingreso" objectType="TABLE" physicalName="ingreso" >
+   <remarks>Esta tabla registra las entradas de dinero a la cuenta de la organización, detallando la transacción, su origen y el monto.</remarks>
+   <folder id="FOLTAB1871" populated="true" name="Columns" physicalName="Columns" type="1">
+    <column id="COL188" populated="true" UUID="39f8b2d8-30bd-4201-8a70-3c37fab35cd1" autoIncrement="true" autoIncrementSequenceName="ingreso_id_ingreso_seq" defaultValue="" name="id_ingreso" nullable="0" physicalName="id_ingreso" precision="0" primaryKeySeq="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único del ingreso.</remarks>
+    </column>
+    <column id="COL189" populated="true" UUID="f8cb1b32-3368-4b0c-934d-06d6f0ca75eb" autoIncrement="false" autoIncrementSequenceName="ingreso_id_cuenta_seq" defaultValue="" name="id_cuenta" nullable="0" physicalName="id_cuenta" precision="0" primaryKeySeq="1" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="4" userDefinedTypeUUID="63b011c7-c81f-4c75-8271-632b3c87f727" >
+     <remarks>Identificador único de la cuenta.</remarks>
+    </column>
+    <column id="COL190" populated="true" UUID="8a19f237-d2e5-40d6-9f4d-50266f616853" autoIncrement="false" autoIncrementSequenceName="ingreso_fecha_seq" defaultValue="" name="fecha" nullable="0" physicalName="fecha" precision="0" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="91" userDefinedTypeUUID="ee349be3-6af2-46e1-b305-975f5354b009" >
+     <remarks>Fecha en que se realizó el ingreso.</remarks>
+    </column>
+    <column id="COL191" populated="true" UUID="ad83c09a-3df0-4ae3-b0a9-583e6f5629c1" autoIncrement="false" autoIncrementSequenceName="ingreso_descripcion_seq" defaultValue="" name="descripcion" nullable="1" physicalName="descripcion" precision="250" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Descripción breve de la transacción de ingreso.</remarks>
+    </column>
+    <column id="COL192" populated="true" UUID="59e5758d-3919-4677-8369-79bdb66bdb21" autoIncrement="false" autoIncrementSequenceName="ingreso_monto_seq" defaultValue="" name="monto" nullable="0" physicalName="monto" precision="12" referenceCount="1" scale="2" sourceDataTypeName="UserDefinedSQLType" type="3" userDefinedTypeUUID="cc1304ea-628a-4fc5-a84a-06ba14759152" >
+     <remarks>Monto de dinero recibido en la transacción.</remarks>
+    </column>
+    <column id="COL193" populated="true" UUID="4a29b7af-c595-495f-8736-fbe5e2b10f6d" autoIncrement="false" autoIncrementSequenceName="ingreso_origen_ingreso_seq" defaultValue="" name="origen_ingreso" nullable="0" physicalName="origen_ingreso" precision="150" referenceCount="1" scale="0" sourceDataTypeName="UserDefinedSQLType" type="12" userDefinedTypeUUID="831ac2d4-0e65-47ec-a0b7-62b7f6b8760a" >
+     <remarks>Combina la fuente y el medio de la transacción (por ejemplo, &quot;banco - transferencia bancaria&quot;).</remarks>
+    </column>
+    </folder>
+    <folder id="FOLTAB1873" populated="true" name="Exported Keys" physicalName="Exported Keys" type="3">
+    </folder>
+    <folder id="FOLTAB1872" populated="true" name="Imported Keys" physicalName="Imported Keys" type="2">
+    </folder>
+    <folder id="FOLTAB1874" populated="true" name="Indices" physicalName="Indices" type="4">
+    <index id="IDX194" populated="true" UUID="9c55a55b-3a78-495c-a536-80a26336b01a" clustered="false" name="pk_id_ingreso" physicalName="pk_id_ingreso" primaryKeyIndex="true" unique="false" >
+     <index-column id="IDC195" populated="true" UUID="4794da79-75d0-461b-924d-432c6c0fd116" ascendingOrDescending="UNSPECIFIED" column-ref="COL188" name="id_ingreso" physicalName="id_ingreso" />
+     <index-column id="IDC196" populated="true" UUID="58b2e195-3461-4395-b62b-d0910f649838" ascendingOrDescending="UNSPECIFIED" column-ref="COL189" name="id_cuenta" physicalName="id_cuenta" />
+    </index>
+   </folder>
+  </table>
+  <relationships>
+   <relationship id="REL197" populated="true" UUID="3f3327ba-4e2f-47c5-bae5-93d95172ac03" deferrability="7" deleteRule="0" fk-table-ref="TAB23" fkCardinality="6" identifying="true" name="asociado_asociado_cuenta_fk" physicalName="asociado_asociado_cuenta_fk" pk-table-ref="TAB1" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP198" populated="true" UUID="1c57fc70-5306-41a8-8629-119dce913dc4" fk-column-ref="COL24" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL2" />
+   </relationship>
+   <relationship id="REL199" populated="true" UUID="45008c70-2774-4564-b8dd-e4c306c42bfd" deferrability="7" deleteRule="1" fk-table-ref="TAB48" fkCardinality="7" identifying="true" name="asociado_credito_fk" physicalName="asociado_credito_fk" pk-table-ref="TAB1" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP200" populated="true" UUID="115e6e41-d98c-4deb-98f4-37b989ba00f5" fk-column-ref="COL50" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL2" />
+   </relationship>
+   <relationship id="REL201" populated="true" UUID="f69bf749-b5a2-4076-8680-7e64aa8bb29e" deferrability="7" deleteRule="1" fk-table-ref="TAB90" fkCardinality="7" identifying="true" name="asociado_tarjeta_fk" physicalName="asociado_tarjeta_fk" pk-table-ref="TAB1" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP202" populated="true" UUID="3c7c88c7-0ecc-4e38-a636-cdb1d30f04b3" fk-column-ref="COL92" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL2" />
+   </relationship>
+   <relationship id="REL203" populated="true" UUID="1a04fe47-1a9b-4df9-be33-3a0e2969a0af" deferrability="7" deleteRule="3" fk-table-ref="TAB137" fkCardinality="6" identifying="true" name="asociado_asociado_servicio_fk" physicalName="asociado_asociado_servicio_fk" pk-table-ref="TAB1" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP204" populated="true" UUID="00b50bed-7e0d-43c5-875a-7f37c89be150" fk-column-ref="COL138" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL2" />
+   </relationship>
+   <relationship id="REL205" populated="true" UUID="303a9056-4f77-4ab1-b66e-84955fd8c184" deferrability="7" deleteRule="0" fk-table-ref="TAB178" fkCardinality="6" identifying="true" name="asociado_pago_servicio_tercero_fk" physicalName="asociado_pago_servicio_tercero_fk" pk-table-ref="TAB1" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP206" populated="true" UUID="04c726e5-6de5-427e-a739-073f18833d26" fk-column-ref="COL179" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL2" />
+   </relationship>
+   <relationship id="REL207" populated="true" UUID="c48cd3b3-5dbe-4fea-99d9-87b0245c2866" deferrability="7" deleteRule="0" fk-table-ref="TAB23" fkCardinality="6" identifying="true" name="cuenta_asociado_cuenta_fk" physicalName="cuenta_asociado_cuenta_fk" pk-table-ref="TAB14" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP208" populated="true" UUID="b13075c2-b22b-4eeb-ad67-14a454440be1" fk-column-ref="COL25" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL15" />
+   </relationship>
+   <relationship id="REL209" populated="true" UUID="5ea347e9-108e-4d64-adc1-ed857ab08494" deferrability="7" deleteRule="1" fk-table-ref="TAB37" fkCardinality="6" identifying="true" name="cuenta_transferencia_fk" physicalName="cuenta_transferencia_fk" pk-table-ref="TAB14" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP210" populated="true" UUID="a2dc73e0-4ae3-4d78-933c-37a1c0b48c97" fk-column-ref="COL39" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL15" />
+   </relationship>
+   <relationship id="REL211" populated="true" UUID="dd3619d6-ed75-438a-b606-cb7170b4c6c8" deferrability="7" deleteRule="1" fk-table-ref="TAB100" fkCardinality="3" identifying="false" name="cuenta_tarjeta_debito_fk" physicalName="cuenta_tarjeta_debito_fk" pk-table-ref="TAB14" pkCardinality="7" updateRule="1" >
+    <column-mapping id="CMP212" populated="true" UUID="4dd22a02-b3f7-4287-888e-12e0f8a973cf" fk-column-ref="COL104" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL15" />
+   </relationship>
+   <relationship id="REL213" populated="true" UUID="35565e25-105d-493d-b023-adf7df35c82d" deferrability="5" deleteRule="2" fk-table-ref="TAB187" fkCardinality="7" identifying="true" name="cuenta_ingreso_fk" physicalName="cuenta_ingreso_fk" pk-table-ref="TAB14" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP214" populated="true" UUID="dfe259bb-1a38-4a77-bcab-e0549579880d" fk-column-ref="COL189" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL15" />
+   </relationship>
+   <relationship id="REL215" populated="true" UUID="43768fa1-954d-4351-8fe9-cb2cb7ad0c03" deferrability="7" deleteRule="1" fk-table-ref="TAB37" fkCardinality="6" identifying="false" name="institucion_externa_transferencia_fk" physicalName="institucion_externa_transferencia_fk" pk-table-ref="TAB30" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP216" populated="true" UUID="416e3408-8c93-45a1-b840-69e561d2a494" fk-column-ref="COL44" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL31" />
+   </relationship>
+   <relationship id="REL217" populated="true" UUID="8e98ce5d-029c-47f1-bcef-7f2fd3c6cc87" deferrability="7" deleteRule="0" fk-table-ref="TAB64" fkCardinality="7" identifying="true" name="credito_cuota_fk" physicalName="credito_cuota_fk" pk-table-ref="TAB48" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP218" populated="true" UUID="3566f5c0-03f5-40b8-9dac-e99703b646ec" fk-column-ref="COL66" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL50" />
+    <column-mapping id="CMP219" populated="true" UUID="f92c60ae-60eb-4991-8319-0dbda96a5399" fk-column-ref="COL67" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL49" />
+   </relationship>
+   <relationship id="REL220" populated="true" UUID="a69c82e3-ba27-49b9-8494-86f27bfcc141" deferrability="7" deleteRule="1" fk-table-ref="TAB110" fkCardinality="3" identifying="false" name="credito_tarjeta_credito_fk" physicalName="credito_tarjeta_credito_fk" pk-table-ref="TAB48" pkCardinality="7" updateRule="1" >
+    <column-mapping id="CMP221" populated="true" UUID="be9fc747-12e7-4485-b710-5813b9de750d" fk-column-ref="COL112" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL50" />
+    <column-mapping id="CMP222" populated="true" UUID="6a306f51-0e92-4a2c-be87-fae050fd686a" fk-column-ref="COL113" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL49" />
+   </relationship>
+   <relationship id="REL223" populated="true" UUID="290b6f2a-4f90-47bf-a553-c95b6a921003" deferrability="7" deleteRule="0" fk-table-ref="TAB77" fkCardinality="7" identifying="true" name="cuota_pago_cuota_credito_fk" physicalName="cuota_pago_cuota_credito_fk" pk-table-ref="TAB64" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP224" populated="true" UUID="a603a76d-6e6a-444b-b287-9d2fd205b5ef" fk-column-ref="COL79" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL65" />
+    <column-mapping id="CMP225" populated="true" UUID="a3a47ffd-78b1-4655-8c64-763f92409518" fk-column-ref="COL81" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL67" />
+    <column-mapping id="CMP226" populated="true" UUID="a8319bf7-a90b-41a8-9401-5ace639a686c" fk-column-ref="COL80" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL66" />
+   </relationship>
+   <relationship id="REL227" populated="true" UUID="ad5cb9f3-471c-4aa7-8326-ad7b8f27c507" deferrability="7" deleteRule="0" fk-table-ref="TAB100" fkCardinality="3" identifying="true" name="tarjeta_tarjeta_debito_fk" physicalName="tarjeta_tarjeta_debito_fk" pk-table-ref="TAB90" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP228" populated="true" UUID="4fc438c7-8a50-426a-8ab8-9b2d433a2d3e" fk-column-ref="COL101" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL91" />
+    <column-mapping id="CMP229" populated="true" UUID="bf565f86-7647-4e3e-abd1-c94add6875f6" fk-column-ref="COL102" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL92" />
+   </relationship>
+   <relationship id="REL230" populated="true" UUID="8938a064-d606-4b63-b2a2-32815ec6559b" deferrability="7" deleteRule="0" fk-table-ref="TAB110" fkCardinality="3" identifying="true" name="tarjeta_tarjeta_credito_fk" physicalName="tarjeta_tarjeta_credito_fk" pk-table-ref="TAB90" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP231" populated="true" UUID="67ba6a2e-e17d-40f9-ba8a-ff08de20b970" fk-column-ref="COL111" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL91" />
+    <column-mapping id="CMP232" populated="true" UUID="120e0f4e-5efe-45da-ab1d-300fa97f6e54" fk-column-ref="COL112" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL92" />
+   </relationship>
+   <relationship id="REL233" populated="true" UUID="a710ab61-edda-4181-935f-19d22625ec3e" deferrability="7" deleteRule="1" fk-table-ref="TAB127" fkCardinality="6" identifying="false" name="tipo_servicio_servicio_fk" physicalName="tipo_servicio_servicio_fk" pk-table-ref="TAB121" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP234" populated="true" UUID="dbfee9ed-565a-495f-a656-f5ff1b6d7a63" fk-column-ref="COL134" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL122" />
+   </relationship>
+   <relationship id="REL235" populated="true" UUID="aa347259-3620-4f2b-96bc-01c507fe4127" deferrability="7" deleteRule="1" fk-table-ref="TAB137" fkCardinality="6" identifying="true" name="servicio_asociado_servicio_fk" physicalName="servicio_asociado_servicio_fk" pk-table-ref="TAB127" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP236" populated="true" UUID="30fa4bb8-7f9f-47a4-bc97-a93a2274271b" fk-column-ref="COL139" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL128" />
+   </relationship>
+   <relationship id="REL237" populated="true" UUID="9e718cb3-13da-4e5c-ac7f-61e6318d5999" deferrability="7" deleteRule="0" fk-table-ref="TAB146" fkCardinality="6" identifying="true" name="asociado_servicio_cuota_servicio_fk" physicalName="asociado_servicio_cuota_servicio_fk" pk-table-ref="TAB137" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP238" populated="true" UUID="bb85c812-d758-4a77-b4c9-58c6b5277848" fk-column-ref="COL148" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL138" />
+    <column-mapping id="CMP239" populated="true" UUID="86b85017-3a95-41e5-9949-6edde31bcf39" fk-column-ref="COL149" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL139" />
+   </relationship>
+   <relationship id="REL240" populated="true" UUID="df40c0ae-bf77-4ede-9b71-82d5f7464b18" deferrability="7" deleteRule="2" fk-table-ref="TAB158" fkCardinality="3" identifying="true" name="cuota_servicio_pago_servicio_fk" physicalName="cuota_servicio_pago_servicio_fk" pk-table-ref="TAB146" pkCardinality="6" updateRule="0" >
+    <column-mapping id="CMP241" populated="true" UUID="0e293f4c-d381-4eea-ae5e-0f396d7f7620" fk-column-ref="COL160" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL149" />
+    <column-mapping id="CMP242" populated="true" UUID="c986f623-8e22-4a71-8b27-9f22db214caa" fk-column-ref="COL161" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL147" />
+    <column-mapping id="CMP243" populated="true" UUID="ae0a22a8-7adb-4991-98f8-50cf4a5d9593" fk-column-ref="COL162" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL148" />
+   </relationship>
+   <relationship id="REL244" populated="true" UUID="f8bf5549-e4c9-45b6-b7b2-46f198423919" deferrability="7" deleteRule="0" fk-table-ref="TAB178" fkCardinality="6" identifying="true" name="servicio_tercero_pago_servicio_tercero_fk" physicalName="servicio_tercero_pago_servicio_tercero_fk" pk-table-ref="TAB171" pkCardinality="2" updateRule="0" >
+    <column-mapping id="CMP245" populated="true" UUID="09c626a3-45f7-4fd8-9939-fe68e95f97f9" fk-column-ref="COL180" name="Column Mapping" physicalName="Column Mapping" pk-column-ref="COL172" />
+   </relationship>
+  </relationships>
+ </target-database>
+ <ddl-generator type="ca.sqlpower.architect.ddl.PostgresDDLGenerator" allow-connection="true" target-schema="public"> </ddl-generator>
+ <liquibase-settings useSeparateChangeSets="false" generateId="false" idStart="1"/>
+ <create-kettle-job-settings filePath="" jobName="" schemaName="" kettleJoinType="0" savingToFile="true" />
+ <play-pen zoom="0.9999999999999998" viewportX="0" viewportY="0" relationship-style="rectilinear" names-displayLogicalNames="true" showPrimaryTag="true" showForeignTag="true" showAlternateTag="true" columnVisibility="ALL" relationshipLabelVisibility="true">
+  <table-pane table-ref="TAB1" x="759" y="499" bgColor="0xb9bbf6" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB14" x="749" y="21" bgColor="0xb9bbf6" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB23" x="743" y="320" bgColor="0xbfd6ff" fgColor="0x0000cc" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB30" x="1414" y="25" bgColor="0xc7d0df" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB37" x="1113" y="24" bgColor="0xc7d0df" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB48" x="408" y="756" bgColor="0xe6d794" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB64" x="39" y="589" bgColor="0xe6d794" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB77" x="22" y="821" bgColor="0xe6d794" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB90" x="353" y="376" bgColor="0xc8dccc" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB100" x="320" y="230" bgColor="0xdfedce" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB110" x="26" y="230" bgColor="0xdfedce" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB121" x="1421" y="487" bgColor="0xf6bcbc" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB127" x="1420" y="303" bgColor="0xf6bcbc" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB137" x="1107" y="311" bgColor="0xe8cfdb" fgColor="0xcc0000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB146" x="1108" y="476" bgColor="0xf6bcbc" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB158" x="1432" y="586" bgColor="0xf6bcbc" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB171" x="1273" y="877" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB178" x="907" y="866" bgColor="0xeeeeee" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-pane table-ref="TAB187" x="406" y="21" bgColor="0xb9bbf6" fgColor="0x000000" rounded="false" dashed="false"/>
+  <table-link relationship-ref="REL197" pkConnection="0.457286432160804" fkConnection="0.5096153846153846" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72"/>
+  <table-link relationship-ref="REL207" pkConnection="0.5077720207253886" fkConnection="0.49038461538461536" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+  <table-link relationship-ref="REL209" pkConnection="0.7168141592920354" fkConnection="0.23893805309734514" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="33"/>
+  <table-link relationship-ref="REL199" pkConnection="0.5502958579881657" fkConnection="0.4549763033175355" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL217" pkConnection="0.4265402843601896" fkConnection="0.6141732283464567" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL223" pkConnection="0.5172413793103449" fkConnection="0.48616600790513836" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+  <table-link relationship-ref="REL201" pkConnection="0.2198952879581152" fkConnection="0.9212598425196851" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL227" pkConnection="0.1507537688442211" fkConnection="0.7354085603112841" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72"/>
+  <table-link relationship-ref="REL211" pkConnection="0.13471502590673576" fkConnection="0.708171206225681" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+  <table-link relationship-ref="REL230" pkConnection="0.11811023622047244" fkConnection="0.8461538461538461" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL220" pkConnection="0.23529411764705882" fkConnection="0.6308411214953271" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72"/>
+  <table-link relationship-ref="REL203" pkConnection="0.8158995815899581" fkConnection="0.3170731707317073" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72"/>
+  <table-link relationship-ref="REL235" pkConnection="0.4645669291338583" fkConnection="0.5309734513274337" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL233" pkConnection="0.3271889400921659" fkConnection="0.8064516129032258" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="72"/>
+  <table-link relationship-ref="REL237" pkConnection="0.5186721991701245" fkConnection="0.46963562753036436" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+  <table-link relationship-ref="REL240" pkConnection="0.9300699300699301" fkConnection="0.06993006993006994" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="33"/>
+  <table-link relationship-ref="REL205" pkConnection="0.949748743718593" fkConnection="0.27358490566037735" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="132"/>
+  <table-link relationship-ref="REL244" pkConnection="0.6235294117647059" fkConnection="0.37373737373737376" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL215" pkConnection="0.4" fkConnection="0.5594405594405595" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+  <table-link relationship-ref="REL213" pkConnection="0.49606299212598426" fkConnection="0.49606299212598426" rLineColor="0x000000" pkLabelText="" fkLabelText="" orientation="18"/>
+ </play-pen>
+ <critic-manager>
+  <critic-grouping platformType="Generic" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PrimaryKeyCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.RelationshipMappingTypeCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.EmptyRelationshipCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.AlphaNumericSequenceNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetDefaultOnColumnWithNoDefaultCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SetNullOnNonNullableColumnCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DuplicateNameCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="DB2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.DB2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="H2" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.H2UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="HSQLDB" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.HSQLDBUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="MySQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLCommentCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.MySQLUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="Oracle" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OraclePhysicalNameCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleReservedWordsCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.OracleUnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="PostgreSQL" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.PostgreSQLReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerUnsupportedFeaturesCritic" severity="ERROR"/>
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServerReservedWordsCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2000" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2000UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+  <critic-grouping platformType="SQL Server 2005" enabled="true">
+   <critic-settings class="ca.sqlpower.architect.ddl.critic.impl.SQLServer2005UnsupportedFeaturesCritic" severity="ERROR"/>
+  </critic-grouping>
+ </critic-manager>
+ <profiles topNCount="10">
+  </profiles>
+  <olap>
+  </olap>
+  <olap-gui>
+  </olap-gui>
+</architect-project>
