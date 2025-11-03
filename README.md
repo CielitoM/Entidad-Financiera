@@ -97,6 +97,13 @@ El sistema ha sido desarrollado como parte de un trabajo práctico académico qu
   - Transformaciones de entidades y relaciones
   - Proceso de normalización documentado
 
+<img width="7320" height="4050" alt="8  Modelo Conceptual 1" src="https://github.com/user-attachments/assets/381ed865-7a74-466e-acfd-44d9e0340585" />
+
+<img width="2973" height="1710" alt="9  Modelo Conceptual 2" src="https://github.com/user-attachments/assets/8c24ffaf-e1d8-41ef-b6f3-c36273573085" />
+
+<img width="1618" height="943" alt="Captura de pantalla 2025-11-03 040618" src="https://github.com/user-attachments/assets/670f3e68-7e3c-4dd8-b119-fe57209914d7" />
+
+
 ### Segunda Etapa - Implementación
 
 #### Procedimientos Almacenados
